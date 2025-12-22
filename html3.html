@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Profile Card - AMOLED</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            /* setting background to black */
+            background-color: #000000; 
+            color: #e0e0e0; 
+            font-family: 'Poppins', sans-serif;
+            padding: 20px;
+        }
+
+        :root {
+            --neon-purple: #a200fffb;
+            --neon-cyan: #00bafe;
+            --dark-surface: #1A1A1A;
+            --darker-surface: #121212;
+        }
+
+        .card {
+            background-color: var(--dark-surface);
+            width: 100%;
+            max-width: 380px;
+            border-radius: 20px;
+            overflow: hidden;
+            
+            position: relative;
+            z-index: 1;
+            /* setting glowing shadow effect */
+            box-shadow: 0 0 20px rgba(189, 0, 255, 0.2),
+                        0 0 40px rgba(0, 242, 254, 0.1);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -2px; left: -2px; right: -2px; bottom: -2px;
+            background: linear-gradient(45deg, var(--neon-purple), var(--neon-cyan), var(--neon-purple));
+            z-index: -1;
+            border-radius: 22px;
+            filter: blur(10px); /* makeing the border glow */
+            opacity: 0.5;
+        }
+
+
+        /* Image Section */
+        .card-header {
+            background: linear-gradient(135deg, #4a00e0 0%, #8e2de2 100%);
+            height: 130px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid var(--dark-surface);
+            position: absolute;
+            bottom: -65px;
+            object-fit: cover;
+            box-shadow: 0 0 15px var(--neon-cyan);
+        }
+
+        /* main content */
+        .card-body {
+            padding: 80px 30px 30px 30px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #ffffff; 
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+             text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+
+        .role {
+            font-size: 0.85rem;
+            color: var(--neon-cyan);
+            font-weight: 600;
+            background: rgba(0, 242, 254, 0.1);
+            border: 1px solid var(--neon-cyan);
+            padding: 6px 18px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            box-shadow: 0 0 10px rgba(0, 242, 254, 0.3);
+        }
+
+        .skills {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .skills li {
+            font-size: 0.75rem;
+            background: var(--darker-surface);
+            border: 1px solid #333;
+            padding: 8px 14px;
+            border-radius: 8px;
+            color: #b0b0b0;
+            transition: all 0.3s ease;
+        }
+        
+        /* adding hover effect to skills */
+        .skills li:hover {
+            border-color: var(--neon-purple);
+            color: #fff;
+            box-shadow: 0 0 10px var(--neon-purple);
+            transform: translateY(-2px);
+        }
+
+        .info-table {
+            width: 100%;
+            margin-bottom: 25px;
+            border-collapse: separate;
+            border-spacing: 0 8px; 
+            font-size: 0.9rem;
+            text-align: left;
+        }
+
+        .info-table td {
+            padding: 12px;
+            background: var(--darker-surface);
+            border: none;
+        }
+
+        .info-table td:first-child {
+            font-weight: 600;
+            color: var(--neon-cyan);
+            border-radius: 8px 0 0 8px;
+            width: 35%;
+        }
+         .info-table td:last-child {
+             border-radius: 0 8px 8px 0;
+             color: #fff;
+         }
+
+        .social-links a {
+            text-decoration: none;
+            color: #b0b0b0;
+            margin: 0 12px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .social-links a:hover {
+            color: var(--neon-cyan);
+            text-shadow: 0 0 8px var(--neon-cyan);
+        }
+
+
+        .contact-section {
+            background: var(--darker-surface);
+            padding: 25px;
+            border-top: 2px solid rgba(189, 0, 255, 0.2);
+        }
+
+        .contact-section h3 {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            background: #252525;
+            border: 1px solid #444;
+            border-radius: 8px;
+            font-family: inherit;
+            color: #fff;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        input::placeholder, textarea::placeholder {
+            color: #777;
+        }
+
+        input:focus, textarea:focus {
+            border-color: var(--neon-purple);
+            box-shadow: 0 0 10px rgba(189, 0, 255, 0.3);
+            background: #2a2a2a;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(45deg, var(--neon-purple), #7000ff);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(189, 0, 255, 0.4);
+        }
+
+        button:hover {
+            box-shadow: 0 0 20px var(--neon-purple), 0 0 40px #7000ff;
+            transform: scale(1.02);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        
+        <div class="card-header">
+            <img src="https://w0.peakpx.com/wallpaper/750/138/HD-wallpaper-google-amoled-black-google-logo-oled.jpg" alt="Profile Picture" class="profile-img">
+        </div>
+
+        <div class="card-body">
+            <h2>Mukul Gupta</h2>
+            <span class="role">BEGINNER DEV</span>
+            
+            <ul class="skills">
+                <li>PYTHON</li>
+                <li>C/C++ LANGUAGE</li>
+                <li>HTML</li>
+            </ul>
+
+            <table class="info-table">
+                <tr>
+                    <td>Semester :</td>
+                    <td>Semester - 2</td>
+                </tr>
+                <tr>
+                    <td>Roll No. :</td>
+                    <td>25DEC021</td>
+                </tr>
+                <tr>
+                    <td>ADDRESS :</td>
+                    <td>Jaipur , Rajasthan , INDIA</td>
+                </tr>
+            </table>
+
+            <div class="social-links">
+                <a href="https://github.com/MukulGuptaofficial001">Github</a>
+                <a href="https://www.linkedin.com/in/mukul-gupta-938a3737a/">Linkedin</a>
+                <a href="https://www.instagram.com/mukul801152/">Instagram</a>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <h3>FOR CONTACT ME </h3>
+            <form action="#">
+                <input type="email" placeholder="Enter Your Email ID..." required>
+                
+                <textarea rows="3" placeholder="Enter Message You Want To Send..."></textarea>
+                
+                <button type="submit">SEND MESSAGE</button>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+</html>
