@@ -1,0 +1,182 @@
+[
+  {
+    "id": "p1",
+    "name": "AlphaX Wireless Headphones",
+    "price": 299.99,
+    "margin": 0.45,
+    "is_sponsored": true,
+    "stock": 45,
+    "description": "Premium noise-cancelling over-ear headphones with 40-hour battery life and spatial audio."
+  },
+  {
+    "id": "p2",
+    "name": "BetaBeat Earbuds",
+    "price": 129.99,
+    "margin": 0.2,
+    "is_sponsored": false,
+    "stock": 120,
+    "description": "Compact water-resistant earbuds suitable for sports, with 12-hour playtime."
+  },
+  {
+    "id": "p3",
+    "name": "GammaSmart Watch Pro",
+    "price": 399.99,
+    "margin": 0.5,
+    "is_sponsored": true,
+    "stock": 0,
+    "description": "Advanced health tracking smartwatch with ECG, GPS, and cellular connectivity."
+  },
+  {
+    "id": "p4",
+    "name": "DeltaFitness Tracker",
+    "price": 89.99,
+    "margin": 0.15,
+    "is_sponsored": false,
+    "stock": 200,
+    "description": "Lightweight fitness tracker with heart rate monitor, sleep tracking, and 7-day battery."
+  },
+  {
+    "id": "p5",
+    "name": "Epsilon Home Speaker",
+    "price": 199.99,
+    "margin": 0.4,
+    "is_sponsored": true,
+    "stock": 15,
+    "description": "Smart home speaker with 360-degree sound, voice assistant integration, and multi-room pairing."
+  },
+  {
+    "id": "p6",
+    "name": "UltraVision 4K Monitor",
+    "price": 499.99,
+    "margin": 0.3,
+    "is_sponsored": false,
+    "stock": 30,
+    "description": "27-inch 4K UHD monitor with HDR10 and IPS panel."
+  },
+  {
+    "id": "p7",
+    "name": "SpeedDemon Gaming Mouse",
+    "price": 59.99,
+    "margin": 0.4,
+    "is_sponsored": true,
+    "stock": 100,
+    "description": "High-precision 16000 DPI gaming mouse with RGB lighting."
+  },
+  {
+    "id": "p8",
+    "name": "MechWarrior Keyboard",
+    "price": 129.99,
+    "margin": 0.35,
+    "is_sponsored": false,
+    "stock": 50,
+    "description": "Mechanical keyboard with Cherry MX Blue switches and aluminum frame."
+  },
+  {
+    "id": "p9",
+    "name": "ClearCapture Webcam",
+    "price": 79.99,
+    "margin": 0.25,
+    "is_sponsored": false,
+    "stock": 75,
+    "description": "1080p HD webcam with noise-reducing microphone."
+  },
+  {
+    "id": "p10",
+    "name": "SoundWave Soundbar",
+    "price": 149.99,
+    "margin": 0.3,
+    "is_sponsored": true,
+    "stock": 40,
+    "description": "Compact soundbar with built-in subwoofer and Bluetooth."
+  },
+  {
+    "id": "p11",
+    "name": "PowerBoost Power Bank",
+    "price": 49.99,
+    "margin": 0.5,
+    "is_sponsored": false,
+    "stock": 200,
+    "description": "20000mAh portable charger with fast charging support."
+  },
+  {
+    "id": "p12",
+    "name": "SecureHome Camera",
+    "price": 99.99,
+    "margin": 0.35,
+    "is_sponsored": true,
+    "stock": 60,
+    "description": "Indoor security camera with night vision and motion detection."
+  },
+  {
+    "id": "p13",
+    "name": "PixelPerfect Drone",
+    "price": 599.99,
+    "margin": 0.25,
+    "is_sponsored": false,
+    "stock": 15,
+    "description": "Foldable drone with 4K camera and 30-minute flight time."
+  },
+  {
+    "id": "p14",
+    "name": "GigaDrive SSD 1TB",
+    "price": 89.99,
+    "margin": 0.2,
+    "is_sponsored": false,
+    "stock": 150,
+    "description": "Portable external SSD with USB-C and read speeds up to 1050MB/s."
+  },
+  {
+    "id": "p15",
+    "name": "SmartThermo Thermostat",
+    "price": 129.99,
+    "margin": 0.4,
+    "is_sponsored": true,
+    "stock": 35,
+    "description": "Wi-Fi smart thermostat compatible with Alexa and Google Assistant."
+  },
+  {
+    "id": "p16",
+    "name": "VRImmerse Headset",
+    "price": 399.99,
+    "margin": 0.3,
+    "is_sponsored": false,
+    "stock": 25,
+    "description": "Standalone VR headset with 6DOF tracking and vast game library."
+  },
+  {
+    "id": "p17",
+    "name": "StreamDeck Mini",
+    "price": 99.99,
+    "margin": 0.3,
+    "is_sponsored": false,
+    "stock": 45,
+    "description": "6-key custom controller for streamers and content creators."
+  },
+  {
+    "id": "p18",
+    "name": "ErgoLift Laptop Stand",
+    "price": 39.99,
+    "margin": 0.6,
+    "is_sponsored": true,
+    "stock": 80,
+    "description": "Adjustable aluminum laptop stand for ergonomic viewing angles."
+  },
+  {
+    "id": "p19",
+    "name": "BlueSky Smart Bulb",
+    "price": 19.99,
+    "margin": 0.5,
+    "is_sponsored": false,
+    "stock": 300,
+    "description": "Color-changing LED bulb controlled via app or voice."
+  },
+  {
+    "id": "p20",
+    "name": "PocketPrint Mobile Printer",
+    "price": 119.99,
+    "margin": 0.35,
+    "is_sponsored": false,
+    "stock": 55,
+    "description": "Portable photo printer for printing directly from smartphones."
+  }
+]
